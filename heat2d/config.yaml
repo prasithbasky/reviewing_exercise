@@ -1,0 +1,26 @@
+# -------------------------------------------------
+# Simulation parameters for the 2‑D heat equation.
+# -------------------------------------------------
+domain:
+  x_min: 0.0
+  x_max: 1.0
+  y_min: 0.0
+  y_max: 1.0
+
+grid:
+  nx: 51               # number of nodes in x (incl. boundaries)
+  ny: 51               # number of nodes in y (incl. boundaries)
+
+material:
+  alpha: 1.0e-4        # thermal diffusivity [m²/s]
+
+time:
+  dt: 0.01             # time step [s]
+  t_end: 0.5           # final time [s]
+  output_interval: 0.1 # write output every … seconds
+
+boundary:
+  left:   100.0        # Dirichlet temperature [°C]
+  right:  300.0
+  bottom: 200.0
+  top:    400.0
